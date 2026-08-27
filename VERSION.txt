@@ -1,0 +1,9 @@
+﻿MaskCorrectionTool
+中文名称：语义分割掩码辅助修正工具
+版本：1.0.0
+平台：Windows 10/11 x64
+打包方式：PyInstaller onedir
+UPX：关闭
+管理员权限：不需要
+
+
